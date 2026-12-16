@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="file_000000000b148211a8843e230c2b0772.png" width="180">
+  <img src="logo.png" width="180">
 </p>
 🛡️ ShieldX – Privacy Protector
 
