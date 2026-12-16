@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "ShieldX - Privacy Protector",
+  "version": "4.0.1",
+  "description": "A privacy-focused ad and tracker domain blocker.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "action": {
+    "default_title": "ShieldX Privacy Protector",
+    "default_popup": "popup.html"
+  }
+}

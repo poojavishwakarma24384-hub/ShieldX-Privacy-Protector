@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShieldX v4.0.1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">X</div>
+      <div>
+        <h1>SHIELD<span>X</span></h1>
+        <p>ADVANCED PRIVACY SUITE</p>
+      </div>
+    </div>
+    <span class="version">v4.0.1</span>
+  </header>
+
+  <section class="hero">
+    <div class="shield-icon">🛡️</div>
+    <h2 id="protectionTitle">Protection Enabled</h2>
+    <p id="protectionDescription">Your selected protection settings are enabled.</p>
+    <div class="status-line">
+      <span id="statusDot" class="dot active"></span>
+      <span id="statusText">Protection ON</span>
+    </div>
+    <button id="toggleProtection" class="main-btn">Disable Protection</button>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h3>Protection Categories</h3><span class="small-tag">CONTROL</span></div>
+    <div class="setting">
+      <div><strong>Ad Blocking</strong><p>Block listed advertising domains</p></div>
+      <label class="switch"><input type="checkbox" id="adsToggle"><span class="switch-ui"></span></label>
+    </div>
+    <div class="setting">
+      <div><strong>Tracker Blocking</strong><p>Block listed tracking domains</p></div>
+      <label class="switch"><input type="checkbox" id="trackersToggle"><span class="switch-ui"></span></label>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat-card"><span>🚫</span><strong id="adCount">0</strong><p>Ad domains</p></div>
+    <div class="stat-card"><span>👁️</span><strong id="trackerCount">0</strong><p>Tracker domains</p></div>
+    <div class="stat-card"><span>✚</span><strong id="customCount">0</strong><p>Custom domains</p></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h3>Custom Blocklist</h3><span class="small-tag">YOUR RULES</span></div>
+    <div class="input-row">
+      <input id="domainInput" type="text" placeholder="example.com" autocomplete="off">
+      <button id="addDomain" class="add-btn">ADD</button>
+    </div>
+    <p class="hint">Enter a complete domain, such as example.com.</p>
+    <div id="domainList" class="domain-list"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <h3>Protection Activity</h3>
+      <button id="clearActivity" class="text-btn">CLEAR</button>
+    </div>
+    <p class="hint">Shows settings changes, not individual blocked requests.</p>
+    <div id="activityList" class="activity-list"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading"><h3>Data Management</h3></div>
+    <div class="tool-buttons">
+      <button id="exportBtn" class="secondary-btn">Export Settings</button>
+      <button id="importBtn" class="secondary-btn">Import Settings</button>
+      <input type="file" id="importFile" accept=".json,application/json" hidden>
+    </div>
+    <div id="exportPanel" class="export-panel" hidden>
+      <p class="export-title">Your settings backup</p>
+      <textarea id="exportText" rows="8" readonly></textarea>
+      <div class="tool-buttons">
+        <button id="copyExport" class="secondary-btn">Copy JSON</button>
+        <button id="downloadExport" class="secondary-btn">Try Download</button>
+      </div>
+      <p class="hint">If download does not work in Preview, copy this text into a file named shieldx-settings.json.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>SHIELDX v4.0.1</p>
+    <p>Privacy is a choice. Protection is a habit.</p>
+    <p id="runtimeNote">Checking runtime...</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>
