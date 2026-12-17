@@ -141,3 +141,15 @@ git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector
 ```
 
 **Note:** These commands clone the repository and run setup validation. Chrome loading remains manual.
+
+🔐 Authentication
+
+ShieldX is hosted in a public GitHub repository.
+
+- No GitHub login is required to clone the repository.
+- No Personal Access Token (PAT) is required.
+- Use the HTTPS clone command directly.
+
+git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git
+
+Note: Authentication may be required for private repositories or authenticated GitHub operations.
