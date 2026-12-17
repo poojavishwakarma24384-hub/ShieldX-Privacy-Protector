@@ -51,7 +51,7 @@ ShieldX-Privacy-Protector/
 
 📌 Version
 
-Current Version: 4.0.1
+Current Version: 4.0.2
 
 👨‍💻 Developer
 
@@ -62,7 +62,7 @@ Created as a learning project focused on browser privacy and extension developme
 MIT License
 
 
-## 🚀 Installation
+## 🚀 Installation 2
 
 ### 1. Clone the Repository
 
@@ -92,3 +92,15 @@ chmod +x install.sh
 4. Select the ShieldX project folder.
 
 **Note:** The installer checks the required project files and prepares the extension. It does not automatically install or enable the extension in Chrome.
+
+
+## 🛠️ Installer Support
+
+ShieldX includes setup validation scripts for:
+
+- Linux / macOS — `install.sh`
+- Windows PowerShell — `install.ps1`
+
+The scripts verify required project files and validate the extension manifest.
+
+**Note:** Browser loading is still a manual step through Chrome's Extensions page.
