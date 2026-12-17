@@ -61,34 +61,34 @@ Created as a learning project focused on browser privacy and extension developme
 
 MIT License
 
-📥 Installation Guide
 
-Follow these steps to install ShieldX on a compatible desktop Chromium-based browser.
+## 🚀 Installation
 
-Step 1: Download
+### 1. Clone the Repository
 
-- Visit the "ShieldX Releases" (../../releases) page.
-- Download the latest "ShieldX-4.0.1.zip" file.
+```bash
+git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git
+cd ShieldX-Privacy-Protector
+```
 
-Step 2: Extract
+### 2. Run the Installer
 
-- Extract the downloaded ZIP file.
-- Make sure "manifest.json", "popup.html", "popup.js", and "style.css" are inside the extracted folder.
+**Linux / macOS**
+```bash
+chmod +x install.sh
+./install.sh
+```
 
-Step 3: Open Chrome Extensions
+**Windows PowerShell**
+```powershell
+.\install.ps1
+```
 
-- Open Google Chrome on your desktop.
-- Visit "chrome://extensions".
-- Turn ON Developer mode.
+### 3. Enable ShieldX in Chrome
 
-Step 4: Install ShieldX
+1. Open `chrome://extensions`
+2. Enable Developer mode.
+3. Click Load unpacked.
+4. Select the ShieldX project folder.
 
-- Click Load unpacked.
-- Select the extracted ShieldX folder containing "manifest.json".
-- ShieldX should now appear in your extensions list.
-
-⚠️ Important Notes
-
-- Standard unpacked extension installation is not supported by Android Chrome.
-- ShieldX requires a compatible Chromium-based desktop browser.
-- Actual ad and tracker blocking should be tested in the target browser.
+**Note:** The installer checks the required project files and prepares the extension. It does not automatically install or enable the extension in Chrome.
