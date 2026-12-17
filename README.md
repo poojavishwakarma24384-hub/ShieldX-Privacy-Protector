@@ -126,3 +126,18 @@ Your privacy. Your control. Your Shield.
 <p align="center">
   Made with ❤️ for a more privacy-conscious web.
 </p>
+
+
+### ⚡ One-Line Setup (Linux / macOS)
+
+```bash
+git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git && cd ShieldX-Privacy-Protector && chmod +x install.sh && ./install.sh
+```
+
+### ⚡ One-Line Setup (Windows PowerShell)
+
+```powershell
+git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git; if ($?) { Set-Location ShieldX-Privacy-Protector; if ($?) { .\install.ps1 } }
+```
+
+**Note:** These commands clone the repository and run setup validation. Chrome loading remains manual.
